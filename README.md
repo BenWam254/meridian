@@ -1,4 +1,4 @@
-# `meridian`
+## `meridian`
 
 A dependency-free, **CRDT-based local-first sync engine with a custom binary delta-replication protocol**, implemented from scratch in pure Rust (`std` only, zero external crates).
 
